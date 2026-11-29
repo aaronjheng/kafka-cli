@@ -228,9 +228,15 @@ func configSourceName(source sarama.ConfigSource) string {
 		return "static-broker"
 	case sarama.SourceDefault:
 		return "default"
-	default:
-		return "unknown"
+	case sarama.SourceDynamicBrokerLogger:
+		return "dynamic-broker-logger"
+	case sarama.SourceClientMetrics:
+		return "client-metrics"
+	case sarama.SourceGroup:
+		return "group"
 	}
+
+	return "unknown"
 }
 
 func renderBrokerTable(brokers []*sarama.Broker, controllerID int32) error {

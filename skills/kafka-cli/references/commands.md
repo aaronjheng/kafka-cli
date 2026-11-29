@@ -38,7 +38,8 @@ kafka cluster config describe --all              # all configs of every broker
   - Empty values print `-`, sensitive values print `*****`, and a broker with no overrides prints
     `No config overrides` instead of a table.
   - `Source` is one of `static-broker`, `dynamic-broker`, `dynamic-default-broker`,
-    `dynamic-topic` (topics only), `default`, `unknown`.
+    `dynamic-broker-logger`, `client-metrics`, `group`, `dynamic-topic` (topics only), `default`,
+    `unknown`.
 
 ## `topic`
 
